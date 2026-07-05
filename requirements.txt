@@ -1,0 +1,16 @@
+pandas
+numpy
+matplotlib
+seaborn
+plotly
+statsmodels
+pmdarima
+prophet
+xgboost
+scikit-learn
+streamlit
+python-docx
+openpyxl
+jupyter
+ipykernel
+kaleido
